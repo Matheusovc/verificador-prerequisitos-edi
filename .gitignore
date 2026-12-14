@@ -1,0 +1,13 @@
+# Relatórios gerados
+*.html
+/relatorios/
+EDI_PreRequisitos/
+
+# Temporários
+*.tmp
+*.log
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
